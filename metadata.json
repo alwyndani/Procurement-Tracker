@@ -1,0 +1,10 @@
+{
+  "name": "Remix: KERA",
+  "description": "An interactive, deep-dive executive analytics portal tracking the $285M Kerala Climate Resilient Agri-Value Chain Modernization (KERA) Project.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

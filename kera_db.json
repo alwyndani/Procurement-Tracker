@@ -1,0 +1,383 @@
+{
+  "sectors": [
+    {
+      "name": "Component 1",
+      "allocated": 1150,
+      "expended": 340
+    },
+    {
+      "name": "Component 2",
+      "allocated": 850,
+      "expended": 210
+    },
+    {
+      "name": "Component 3",
+      "allocated": 265,
+      "expended": 85
+    },
+    {
+      "name": "Component 4",
+      "allocated": 100,
+      "expended": 0
+    }
+  ],
+  "tenders": [
+    {
+      "id": "t_101",
+      "packageNumber": "KERA-P01/2024",
+      "title": "Establishment of Smart Climate-Control Greenhouses in Idukki",
+      "sector": "Component 1",
+      "status": "Live",
+      "cost": 15.2,
+      "dateUpdated": "2024-06-20"
+    },
+    {
+      "id": "t_102",
+      "packageNumber": "KERA-P02/2024",
+      "title": "Micro-Irrigation Solar Power Pump Distribution - Phase 1",
+      "sector": "Component 1",
+      "status": "Evaluation",
+      "cost": 28.43,
+      "dateUpdated": "2024-09-02"
+    }
+  ],
+  "contracts": [
+    {
+      "id": "c_101",
+      "packageNumber": "KERA-P03/2024",
+      "title": "Reconstruction of 12 Major Agri-Access Rural Roads",
+      "contractor": "Kerala Bridge & Roadways Ltd",
+      "value": 41.2,
+      "dateSigned": "2024-11-28",
+      "status": "In Progress",
+      "sector": "Component 2",
+      "progressPercentage": 15
+    }
+  ],
+  "alerts": [
+    {
+      "id": "al_1",
+      "type": "OVERDUE",
+      "title": "Technical Evaluation Delayed",
+      "packageNumber": "KERA-P02/2024",
+      "packageTitle": "Micro-Irrigation Solar Power Pump Distribution - Phase 1",
+      "detail": "Bids evaluation overdue by 12 days. Requires fast-track technical clearances from state board.",
+      "timeLabel": "12 days delayed"
+    },
+    {
+      "id": "al_2",
+      "type": "WARNING",
+      "title": "Access Road Environmental Hazard Warning",
+      "packageNumber": "KERA-P03/2024",
+      "packageTitle": "Reconstruction of 12 Major Agri-Access Rural Roads",
+      "detail": "Seasonal landslip and flood concerns flagged near Sector 4 sub-path.",
+      "timeLabel": "3 days ago"
+    }
+  ],
+  "finances": {
+    "totalBudget": 2365,
+    "availableBalance": 1730
+  },
+  "procurements": [
+    {
+      "id": "p_1780049198795",
+      "refNumber": "kera/09/rfb",
+      "name": "Supply of chromotograph",
+      "amount": 1000000,
+      "status": "Awarded",
+      "sector": "Component 1",
+      "component": "Component 1",
+      "description": "Supply of chromotograph package planned for Component 1 operations under KERA guidelines.",
+      "planningDate": "2026-05-29",
+      "documents": [
+        {
+          "id": "d_init_1780049198795",
+          "name": "Procurement Plan Core Draft",
+          "status": "Approved",
+          "dateUpdated": "2026-05-29"
+        }
+      ],
+      "milestones": [
+        {
+          "id": "m_init_0_1780049198795",
+          "title": "Allocation Review in State Register",
+          "status": "Completed",
+          "dueDate": "2026-05-29"
+        },
+        {
+          "id": "m_init_1_1780049198795",
+          "title": "Tender Specifications Freeze",
+          "status": "Pending",
+          "dueDate": "2026-05-29"
+        }
+      ],
+      "payments": [],
+      "procurementThroughStep": true,
+      "stepRefNumber": "step1",
+      "reviewType": "Post Review",
+      "marketApproach": "Open National",
+      "competitionType": "Open",
+      "marketCoverage": "National",
+      "vendorOrigin": "",
+      "categoryOfProcurement": "Consultant Service",
+      "procurementMethod": "QCBS",
+      "procurementProcess": "Postqualification",
+      "biddingProcessType": "Single Stage – Two Envelope",
+      "contractType": "Time Based",
+      "bidValidityPeriod": 237,
+      "plannedTenderDate": "2026-06-01",
+      "plannedAwardDate": "2026-07-31",
+      "plannedContractSigningDate": "2026-08-05",
+      "tenderPublished": true,
+      "tenderPublishDate": "2026-06-01",
+      "preBidDate": "2026-06-08",
+      "tenderOpeningDate": "2026-06-30",
+      "bidValidityEndDate": "2026-09-30",
+      "evaluationType": "Total Evaluation",
+      "bidders": [
+        {
+          "id": "bidder-1780049453958-0",
+          "name": "Bidder #1",
+          "address": "",
+          "email": "",
+          "phone": "",
+          "techStatus": "Responsive",
+          "quotedAmount": 0,
+          "gstPercent": 18,
+          "totalAmount": 0,
+          "specificExperience": 9,
+          "methodology": 19,
+          "keyPersonnel": 49,
+          "transferOfKnowledge": 9,
+          "participationByNationals": 9,
+          "totalTechnicalScore": 95,
+          "techStatusQCBS": "Qualified",
+          "financialProposalAmount": 2300000,
+          "financialScore": 100,
+          "combinedScore": 96,
+          "combinedRank": 1
+        }
+      ],
+      "numBidders": 1,
+      "techEvalApprovalDate": "2026-07-08",
+      "financialOpeningDate": "2026-07-09",
+      "financialEvalApprovalDate": "2026-07-10",
+      "bidValidityExtensionNeeded": false,
+      "minQualifyingTechnicalScore": 75,
+      "techWeightage": 80,
+      "finWeightage": 20,
+      "maxSpecificExperience": 10,
+      "maxMethodology": 20,
+      "maxKeyPersonnel": 50,
+      "maxTransferOfKnowledge": 10,
+      "maxParticipationByNationals": 10,
+      "isTransferOfKnowledgeEnabled": true,
+      "isParticipationByNationalsEnabled": true,
+      "loaNegotiation": "No",
+      "loaNumber": "kera/09",
+      "loaDate": "2026-07-15",
+      "loaAmount": 2300000,
+      "loaSaved": true,
+      "contractCreatedId": "KERA/CONT/2026/78",
+      "contractorName": "Bidder #1"
+    },
+    {
+      "id": "p_1",
+      "refNumber": "KERA-P01/2024",
+      "name": "Establishment of Smart Climate-Control Greenhouses in Idukki",
+      "amount": 152000000,
+      "status": "Not Tendered",
+      "sector": "Component 1",
+      "component": "Greenhouse Tech",
+      "description": "High-efficiency automated greenhouses for high-altitude spice-growers training initiative.",
+      "planningDate": "2024-04-15",
+      "floatingDate": "2024-06-20",
+      "documents": [
+        {
+          "id": "d_1",
+          "name": "Procurement Plan v2.pdf",
+          "status": "Approved",
+          "dateUpdated": "2024-05-01"
+        }
+      ],
+      "milestones": [
+        {
+          "id": "ms_101",
+          "title": "Site Identification & Clearance",
+          "status": "Completed",
+          "dueDate": "2024-05-30"
+        }
+      ],
+      "payments": []
+    },
+    {
+      "id": "p_2",
+      "refNumber": "KERA-P02/2024",
+      "name": "Micro-Irrigation Solar Power Pump Distribution - Phase 1",
+      "amount": 284300000,
+      "status": "Not Tendered",
+      "sector": "Component 1",
+      "component": "Irrigation Support",
+      "description": "Installation of community-based micro-drip networks spanning coastal Wayanad and Palakkad zones.",
+      "planningDate": "2024-05-01",
+      "floatingDate": "2024-07-15",
+      "techEvalDate": "2024-09-02",
+      "documents": [],
+      "milestones": [
+        {
+          "id": "ms_102",
+          "title": "Tender Bid Opening",
+          "status": "Completed",
+          "dueDate": "2024-08-30"
+        }
+      ],
+      "payments": []
+    },
+    {
+      "id": "p_3",
+      "refNumber": "KERA-P03/2024",
+      "name": "Reconstruction of 12 Major Agri-Access Rural Roads",
+      "amount": 412000000,
+      "status": "Not Tendered",
+      "sector": "Component 2",
+      "component": "Agri-Access Roads",
+      "description": "Paving of climate-supportive access paths connecting remote farming clusters to regional markets.",
+      "planningDate": "2024-06-10",
+      "floatingDate": "2024-08-05",
+      "awardDate": "2024-11-20",
+      "contractorName": "Kerala Bridge & Roadways Ltd",
+      "documents": [],
+      "milestones": [
+        {
+          "id": "ms_103",
+          "title": "Mobilization Advance Release",
+          "status": "Completed",
+          "dueDate": "2024-12-05"
+        }
+      ],
+      "payments": []
+    },
+    {
+      "id": "p_4",
+      "refNumber": "KERA-P04/2024",
+      "name": "Digital Agricultural Register & Advisory App Module",
+      "amount": 42000000,
+      "status": "Not Tendered",
+      "sector": "Component 3",
+      "component": "Extension Digitalization",
+      "description": "Design and rollout of cloud advisory system to deliver real-time rain alerts and crop diseases forecasting.",
+      "planningDate": "2024-10-01",
+      "documents": [],
+      "milestones": [
+        {
+          "id": "ms_104",
+          "title": "Software Architecture Design Approval",
+          "status": "In Progress",
+          "dueDate": "2024-12-25"
+        }
+      ],
+      "payments": []
+    }
+  ],
+  "erpContracts": [
+    {
+      "id": "ec_1",
+      "contractNumber": "KERA-CON-001",
+      "procurementId": "p_3",
+      "packageName": "Reconstruction of 12 Major Agri-Access Rural Roads",
+      "contractorName": "Kerala Bridge & Roadways Ltd",
+      "contractValue": 412000000,
+      "totalContractAmount": 486160000,
+      "contractType": "Item Rate",
+      "agreementDate": "2024-11-28",
+      "startDate": "2024-12-01",
+      "endDate": "2026-06-01",
+      "status": "Active",
+      "milestones": [
+        {
+          "id": "km_1",
+          "name": "Mobilization Works",
+          "type": "Deliverable",
+          "plannedDate": "2024-12-15",
+          "status": "Completed",
+          "value": 41200000
+        }
+      ],
+      "deliverables": [
+        {
+          "id": "kd_1",
+          "name": "Mobilization Layout Report",
+          "status": "Approved",
+          "submissionDate": "2024-12-10"
+        }
+      ],
+      "payments": [
+        {
+          "id": "kp_1",
+          "invoiceNumber": "INV-101",
+          "invoiceDate": "2024-12-05",
+          "invoiceAmount": 41200000,
+          "gstAmount": 7416000,
+          "totalInvoiceAmount": 48616000,
+          "paymentStatus": "Paid",
+          "ReleaseDate": "2024-12-12"
+        }
+      ],
+      "amendments": []
+    },
+    {
+      "id": "cont_p_1780049198795",
+      "contractNumber": "KERA/CONT/2026/78",
+      "procurementId": "p_1780049198795",
+      "packageName": "Supply of chromotograph",
+      "tenderRefNumber": "kera/09/rfb",
+      "component": "Component 1",
+      "categoryOfProcurement": "Consultant Service",
+      "procurementMethod": "QCBS",
+      "contractorName": "Bidder #1",
+      "address": "Plot 42-B, Industrial Park Sector 5, Cochin, Kerala",
+      "email": "contracts@l1contractor.in",
+      "phone": "+91-98453-22114",
+      "contractValue": 2300000,
+      "gstAmount": 414000,
+      "totalContractAmount": 2300000,
+      "contractType": "Time Based",
+      "agreementDate": "2026-07-15",
+      "startDate": "2026-07-15",
+      "endDate": "2027-07-15",
+      "defectLiabilityPeriodMonths": 0,
+      "status": "Active",
+      "guaranteeAvailable": false,
+      "guaranteeType": "",
+      "guaranteeNumber": "",
+      "guaranteeAmount": 0,
+      "guaranteeValidityDate": "",
+      "guaranteeBank": "",
+      "guaranteeAdditionalDeposit": false,
+      "milestones": [
+        {
+          "id": "cm_p_1780049198795_1",
+          "name": "Inception Report Presentation",
+          "type": "Deliverable",
+          "plannedDate": "2026-07-15",
+          "value": 230000,
+          "status": "Pending",
+          "remarks": "Initial inception specs after commissioning."
+        },
+        {
+          "id": "cm_p_1780049198795_2",
+          "name": "Physical Progress Completion Milestone 1",
+          "type": "Payment Linked",
+          "plannedDate": "2027-07-15",
+          "value": 1150000,
+          "status": "Pending",
+          "remarks": "Passed milestone review for payment releases."
+        }
+      ],
+      "deliverables": [],
+      "payments": [],
+      "amendments": []
+    }
+  ],
+  "reportTemplates": []
+}
